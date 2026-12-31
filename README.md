@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="Larder — Flutter Recipe Browser" width="100%" />
+</p>
+
 # Larder (`Dummy.Recipeapp`)
 
 An everyday Flutter recipe browser with Provider state management, category & dietary filtering, live search, checkable ingredients and steps, and local favorites persistence.
